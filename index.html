@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Voice Matters | Support UMB for SRC President</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <span class="logo-text">TEAM UMB</span>
+                    <span class="logo-tag">#DeyForYou</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#share" class="nav-link">Share Your Voice</a>
+                    <a href="#about" class="nav-link">About UMB</a>
+                    <a href="#vision" class="nav-link">Vision</a>
+                </div>
+            </nav>
+            
+            <div class="hero-content">
+                <div class="hero-text animate-slide-up">
+                    <h1 class="hero-title">Your Voice, <span class="highlight">Our Mission</span></h1>
+                    <p class="hero-subtitle">Share your thoughts on the upcoming UDS-SRC Elections and let's build a better campus together</p>
+                    <p class="hero-quote">"UMB - The Leader You Can Trust"</p>
+                    <div class="cta-buttons">
+                        <a href="#share" class="cta-btn primary-btn">Share Your Message <i class="fas fa-chevron-right"></i></a>
+                        <a href="#vision" class="cta-btn secondary-btn">Learn About Our Vision</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image animate-slide-right">
+                    <div class="vote-card">
+                        <div class="vote-card-header">
+                            <h3><i class="fas fa-vote-yea"></i> Support UMB</h3>
+                        </div>
+                        <div class="vote-card-body">
+                            <div class="candidate-info">
+                                <div class="candidate-name">
+                                    <h4>Umar Mariam Boresa</h4>
+                                    <p>For SRC President</p>
+                                </div>
+                            </div>
+                            <div class="tagline">
+                                <p><i class="fas fa-heart"></i> The Leader Who Cares</p>
+                                <p><i class="fas fa-hands-helping"></i> Team UMB Dey For You!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Share Your Voice Section -->
+    <section id="share" class="section share-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-on-scroll">Share Your Message</h2>
+                <p class="section-subtitle animate-on-scroll">Your views and thoughts will help shape our campaign and campus future</p>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="form-container animate-on-scroll">
+                <div class="form-card">
+                    <div class="form-header">
+                        <h3><i class="fas fa-comment-alt"></i> Student Voice Portal</h3>
+                        <p>Share your view about UMB, as well as your expectations</p>
+                    </div>
+                    
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i> Email Address
+                                <span class="required">*</span>
+                            </label>
+                            <div class="input-with-icon">
+                                <input type="email" id="email" name="email" required placeholder="student@uds.edu.gh">
+                                <i class="fas fa-at input-icon"></i>
+                            </div>
+                            <div class="hint">We only request this to prevent duplicate submissions from individuals</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="support">
+                                <i class="fas fa-handshake"></i> Will you support team UMB?
+                                <span class="required">*</span>
+                            </label>
+                            <div class="input-with-icon">
+                                <input type="text" id="support" name="support" required placeholder="E.g., Team UMB, Another candidate, Undecided...">
+                                <i class="fas fa-user-check input-icon"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="advice">
+                                <i class="fas fa-lightbulb"></i> Your Advice & Expectations
+                            </label>
+                            <div class="input-with-icon">
+                                <textarea id="advice" name="advice" rows="4" placeholder="What do you expect from the SRC elections? What issues matter most to you? Any advice for the candidates..."></textarea>
+                                <i class="fas fa-edit input-icon textarea-icon"></i>
+                            </div>
+                            <div class="hint">Your thoughts will help us serve you better</div>
+                        </div>
+                        
+                        <div class="form-footer">
+                            <button type="submit" class="submit-btn" id="submitBtn">
+                                <span class="btn-text">Share Your Voice</span>
+                                <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+                            </button>
+                            <p class="form-note">
+                                <i class="fas fa-lock"></i> Your response is kept confidential. Only aggregated data will be used.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="info-card animate-on-scroll">
+                    <div class="info-card-header">
+                        <h4><i class="fas fa-info-circle"></i> Why Share Your Voice?</h4>
+                    </div>
+                    <div class="info-card-body">
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Help shape UMB's campaign priorities</li>
+                            <li><i class="fas fa-check-circle"></i> Your concerns will be directly addressed</li>
+                            <li><i class="fas fa-check-circle"></i> Build a campus that works for all students</li>
+                            <li><i class="fas fa-check-circle"></i> Contribute to transparent student governance</li>
+                        </ul>
+                        
+                        <div class="trust-badge">
+                            <div class="trust-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="trust-text">
+                                <h5>UMB: The Leader You Can Trust</h5>
+                                <p>Proven integrity, genuine care, and unwavering commitment to student welfare.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vote-reminder">
+                            <h5><i class="fas fa-vote-yea"></i> Remember to Vote!</h5>
+                            <p>Your vote is your power. Use it to elect <strong>UMB</strong> - the candidate who truly represents you.</p>
+                            <div class="slogan">
+                                <span class="slogan-text">#UMBForSRC</span>
+                                <span class="slogan-text">#TeamUMBDeyForYou</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About UMB Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-on-scroll">Why Umar Mariam Boresa?</h2>
+                <p class="section-subtitle animate-on-scroll">Meet the candidate who puts students first</p>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Student-Centered</h3>
+                    <p>Every decision, every policy, every action is focused on student welfare and development.</p>
+                </div>
+                
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Transparent Leadership</h3>
+                    <p>Open communication, accountable governance, and regular student engagement.</p>
+                </div>
+                
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Academic Excellence</h3>
+                    <p>Advocating for better learning facilities, research support, and academic resources.</p>
+                </div>
+                
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Welfare Focused</h3>
+                    <p>Prioritizing hostel conditions, healthcare, security, and student well-being.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="section vision-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-on-scroll">Our Vision for UDS</h2>
+                <p class="section-subtitle animate-on-scroll">Building a campus where every student thrives</p>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="vision-content">
+                <div class="vision-main animate-on-scroll">
+                    <div class="vision-card">
+                        <h3><i class="fas fa-bullseye"></i> Key Priorities</h3>
+                        <ul class="vision-list">
+                            <li><strong>Enhanced Student Welfare:</strong> Improved hostel facilities and healthcare services</li>
+                            <li><strong>Academic Support:</strong> Better library resources and learning spaces</li>
+                            <li><strong>Transparent SRC:</strong> Regular town halls and financial accountability</li>
+                            <li><strong>Campus Development:</strong> Safer, cleaner, and more inclusive environment</li>
+                            <li><strong>Student Empowerment:</strong> Skills development and entrepreneurship programs</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="vision-image animate-on-scroll">
+                    <div class="vision-quote">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="quote-text">"My commitment is to serve with integrity, lead with compassion, and represent every UDS student with dedication. Together, we can build the UDS we all deserve."</p>
+                        <p class="quote-author">- Umar Mariam Boresa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>TEAM UMB</h3>
+                    <p>Umar Mariam Boresa for SRC President</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-message">
+                    <h4><i class="fas fa-vote-yea"></i> Your Vote Matters!</h4>
+                    <p>This election is about choosing a leader who genuinely cares about students. Vote for trust, vote for integrity, vote for progress.</p>
+                    <p class="footer-slogan"><strong>VOTE UMB - THE LEADER YOU CAN TRUST!</strong></p>
+                    <p class="footer-tagline">#TeamUMB #DeyForYou #UMBForSRCPresident</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 Team UMB Campaign. All rights reserved. | UDS-SRC Elections</p>
+                <p class="disclaimer">This is an independent campaign site. Messages are anonymous and confidential.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content animate-pop">
+            <div class="modal-header">
+                <i class="fas fa-check-circle"></i>
+                <h3>Thank You for Sharing Your Voice!</h3>
+            </div>
+            <div class="modal-body">
+                <p>Your message has been received. Your thoughts and opinions are valuable to us as we work to serve you better.</p>
+                <div class="modal-reminder">
+                    <h4><i class="fas fa-star"></i> Remember to Vote for UMB!</h4>
+                    <p>Support the candidate who listens, cares, and delivers. <strong>Umar Mariam Boresa</strong> is the leader you can trust for real change.</p>
+                </div>
+                <p class="modal-tagline">Team UMB Dey For You! <i class="fas fa-heart"></i></p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" id="closeModal">Continue Sharing</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div class="modal" id="errorModal">
+        <div class="modal-content animate-pop">
+            <div class="modal-header error">
+                <i class="fas fa-exclamation-circle"></i>
+                <h3>Submission Error</h3>
+            </div>
+            <div class="modal-body">
+                <p id="errorMessage">There was an error submitting your message. Please try again.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" id="closeErrorModal">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
